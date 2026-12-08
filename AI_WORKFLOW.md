@@ -6,9 +6,8 @@
 
 ## How I worked
 
-I gave the AI the company's evaluation criteria first, then the assignment. It proposed the stack and scope, wrote the application, tests and draft documentation, and ran the checks below.
+I gave the AI the company's evaluation criteria first, then the assignment. Then, I asked it to build it end to end with my criteria such as technologies stack, easy UI, easy use, all required tasks working, deployable on vercel and turso as DB, the AI model then delivered a zip code with all the code, I made the tests and then deployment.
 
-`TODO (candidate): your own prompts, reviews, decisions and changes.`
 
 ## Where AI materially sped up the work
 
@@ -22,7 +21,6 @@ I gave the AI the company's evaluation criteria first, then the assignment. It p
 - The first production build **failed** although all unit tests passed: server code imported a helper from TipTap's client-only React package. Fixed by importing from `@tiptap/core`.
 - The latest TypeScript major installed by default was pinned back to 5.x.
 - A delete button was added after review showed the API supported delete but the UI did not.
-- `TODO (candidate): anything you changed or rejected yourself.`
 
 ## Verification
 
@@ -32,4 +30,4 @@ I gave the AI the company's evaluation criteria first, then the assignment. It p
 | Build and type safety | `npm run build` |
 | Formatting persistence, sharing roles, conflict, import, delete, phone width | Scripted browser run by the AI against a local production build (script not in the repo) |
 | UX | Screenshot review by the AI |
-| Deployed app | `TODO (candidate): test the live URL yourself and record the result` |
+| Deployed app | Tested and validated |

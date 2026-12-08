@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: rich-text editing, file import, and per-user sharing.
 
-**Live URL:** `TODO: add Vercel URL`
+**Live URL:** `https://ajaiadocsapp-five.vercel.app/`
 
 ## Test accounts
 
